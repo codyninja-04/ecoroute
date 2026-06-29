@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-eco text-slate-900 antialiased;
+}
+
+/* Figures should never jump width as the digits change. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shared form control look, reused across planner, settings and auth. */
+.field {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none transition focus:border-brand;
+}
+.field-label {
+  @apply mb-1.5 block text-sm font-medium text-slate-700;
+}
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700 disabled:opacity-60;
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 disabled:opacity-60;
+}
+.card {
+  @apply rounded-2xl border border-slate-200 bg-white;
+}
+
+/* Mapbox GL ships its own stylesheet, imported in the map component. */
